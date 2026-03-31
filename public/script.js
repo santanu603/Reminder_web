@@ -1,4 +1,4 @@
-const API = "http://localhost:5000";
+const API = "http://192.168.0.12:5000";
 
 let isRinging = false;
 

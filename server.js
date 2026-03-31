@@ -38,7 +38,9 @@ app.delete("/delete/:id", async (req, res) => {
     res.send("Deleted");
 });
 
-app.listen(5000, () => console.log("Server running on port 5000"));
+app.listen(5000, "0.0.0.0", () => {
+    console.log("Server running on all devices");
+});
 
 // Update reminder
 app.put("/update/:id", async (req, res) => {
